@@ -1,0 +1,20 @@
+[
+{
+    "podcastName": "flow",
+    "episode": "COMO GANHAR DINHEIRO COM O MERCADO IMOBILIÁRIO - Mônica Medeiros",
+    "videoId": "gAHW9f0asLE",
+    "categories": ["investimento", "dinheiro"]
+},
+{
+    "podcastName": "flow",
+    "episode": "VICE-PRESIDENTE DA KASPERSKY - Claudio Martinelli",
+    "videoID": "wD6oFpEEAak",
+    "categories": ["tecnologia", "programação"]
+},
+{
+    "podcastName": "venus",
+    "episode": "FLÁVIO BOLSONARO - Inteligência Ltda. Podcast #1806",
+    "videoID": "GWRMgy_C5Kg",
+    "categories": ["política", "eleição"]
+}
+]
